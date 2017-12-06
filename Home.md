@@ -1,5 +1,7 @@
 Welcome to the L1_APP wiki!
 
+[Calendrier UFR Sciences](http://unice.fr/faculte-des-sciences/contenus-riches/documents-telechargeables/scolarite/Calendrier20162017sciences.pdf)
+
 ## planning hebdomadaire
 
 
