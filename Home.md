@@ -2,6 +2,14 @@ Welcome to the L1_APP wiki!
 
 [Calendrier UFR Sciences](http://unice.fr/faculte-des-sciences/contenus-riches/documents-telechargeables/scolarite/Calendrier20162017sciences.pdf)
 
+## Equipe Enseignante
+
+* OD: Olivier Dalle (Cours+TD+TP)
+* FA: Francis Avnaim (TD+TP)
+* EL: Etienne Lozès (TD)
+* CM: Cyrille Mascart (TD)
+* AP: Alessio Pagliari
+
 ## planning hebdomadaire
 
 
@@ -10,7 +18,7 @@ Welcome to the L1_APP wiki!
 | Lun | TD:P1 (FA)   | TD:E (OD)    |        |             |        |        |        |
 |     |              | TD:P2 (EL)   |        |             |        |        |        |
 | Mar |              |              |        | TP:E (OD+??)|        |        |        |
-| Mer | TP:M2 (FA+??)| TP:M1 (FA+??)|        | TD:M1 (??)  |        |        |        |
-|     |              | TD:M2 (??)   |        |             |        |        |        |
-| Jeu | TP:PA (FA+??)|              |        |             |        |        |        |
-| Ven | TP:PB (FA+??)|              |        |             |        |        |        |
+| Mer | TP:M2 (FA+AP)| TP:M1 (FA+AP)|        | TD:M1 (CM)  |        |        |        |
+|     |              | TD:M2 (CM)   |        |             |        |        |        |
+| Jeu | TP:PA (FA+AP)|              |        |             |        |        |        |
+| Ven | TP:PB (FA+WL)|              |        |             |        |        |        |
