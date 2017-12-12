@@ -8,7 +8,8 @@ Welcome to the L1_APP wiki!
 * FA: Francis Avnaim (TD+TP)
 * EL: Etienne Lozès (TD)
 * CM: Cyrille Mascart (TD)
-* AP: Alessio Pagliari
+* AP: Alessio Pagliari (TP)
+* WL: William Lochet (TP)
 
 ## planning hebdomadaire
 
@@ -21,4 +22,4 @@ Welcome to the L1_APP wiki!
 | Mer | TP:M2 (FA+AP)| TP:M1 (FA+AP)|        | TD:M1 (CM)  |        |        |        |
 |     |              | TD:M2 (CM)   |        |             |        |        |        |
 | Jeu | TP:PA (FA+AP)|              |        |             |        |        |        |
-| Ven | TP:PB (FA+WL)|              |        |             |        |        |        |
+| Ven | TP:PB (FA+??)|              |        |             |        |        |        |
