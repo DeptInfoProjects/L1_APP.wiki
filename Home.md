@@ -10,6 +10,7 @@ Welcome to the L1_APP wiki!
 * CM: Cyrille Mascart (TD)
 * AP: Alessio Pagliari (TP)
 * WL: William Lochet (TP)
+* JC: Julien Chabé
 
 ## planning hebdomadaire
 
