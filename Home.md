@@ -17,7 +17,7 @@ Welcome to the L1_APP wiki!
 
 |     | 8h00         | 9h45         | 11h30  | 13h15       | 15h00  | 16h45  | 18h30  |
 |:----|:-------------|:-------------|:-------|:------------|:-------|:-------|:-------|
-| Lun | TD:P1 (FA) <br> M2.4   | TD:E (OD) <br> C1.1   |        |             |        | Cours (OD) <br> Amph. Phys2 |        |
+| Lun | TD:P1 (FA) <br> M2.4   | TD:E (OD) <br> M3.4   |        |             |        | Cours (OD) <br> Amph. Phys2 |        |
 |     |              | TD:P2 (EL)  <br> M2.4  |        |             |        |        |        |
 | Mar |              |              |        | TP:E (OD+WL) <br>PV201/202 |        |        |        |
 | Mer | TP:M2 (FA+AP) <br> PV201/212 | TP:M1 (FA+AP) <br> PV201/212 |        | TD:M1 (CM) <br> M3.3  |        |        |        |
