@@ -22,8 +22,8 @@ Welcome to the L1_APP wiki!
 | Mar |              |              |        | TP:E (OD+WL) <br>PV201/202 |        |        |        |
 | Mer | TP:M2 (FA+AP) <br> PV201/212 | TP:M1 (FA+AP) <br> PV201/212 |        | TD:M1 (CM)  |        |        |        |
 |     |              | TD:M2 (CM)   |        |             |        |        |        |
-| Jeu | TP:PA (FA+AP)|              |        |             |        |        |        |
-| Ven | TP:PB (FA+JC)|              |        |             |        |        |        |
+| Jeu | TP:PA (FA+AP) <br> PV201-202|              |        |             |        |        |        |
+| Ven | TP:PB (FA+JC) <br> PV214-215|              |        |             |        |        |        |
 
 NB: Les séances de TD du lundi commencent avec une semaine de décalage (le TD1 a lieu une semaine après le 1er cours)
 11 semaines de cours.
