@@ -24,3 +24,7 @@ Welcome to the L1_APP wiki!
 |     |              | TD:M2 (CM)   |        |             |        |        |        |
 | Jeu | TP:PA (FA+AP)|              |        |             |        |        |        |
 | Ven | TP:PB (FA+JC)|              |        |             |        |        |        |
+
+NB: Les séances de TD du lundi commencent avec une semaine de décalage (le TD1 a lieu une semaine après le 1er cours)
+11 semaines de cours.
+12 semaines TD/TP.
