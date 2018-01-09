@@ -20,8 +20,8 @@ Welcome to the L1_APP wiki!
 | Lun | TD:P1 (FA) <br> M2.4   | TD:E (OD) <br> C1.1   |        |             |        | Cours (OD) <br> Amph. Phys2 |        |
 |     |              | TD:P2 (EL)  <br> M2.4  |        |             |        |        |        |
 | Mar |              |              |        | TP:E (OD+WL) <br>PV201/202 |        |        |        |
-| Mer | TP:M2 (FA+AP) <br> PV201/212 | TP:M1 (FA+AP) <br> PV201/212 |        | TD:M1 (CM)  |        |        |        |
-|     |              | TD:M2 (CM)   |        |             |        |        |        |
+| Mer | TP:M2 (FA+AP) <br> PV201/212 | TP:M1 (FA+AP) <br> PV201/212 |        | TD:M1 (CM) <br> M3.3  |        |        |        |
+|     |              | TD:M2 (CM) <br> M3.3  |        |             |        |        |        |
 | Jeu | TP:PA (FA+AP) <br> PV201-202|              |        |             |        |        |        |
 | Ven | TP:PB (FA+JC) <br> PV214-215|              |        |             |        |        |        |
 
