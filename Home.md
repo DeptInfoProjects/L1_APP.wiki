@@ -20,7 +20,7 @@ Welcome to the L1_APP wiki!
 | Lun | TD:P1 (FA)   | TD:E (OD)    |        |             |        | Cours (OD) |        |
 |     |              | TD:P2 (EL)   |        |             |        |        |        |
 | Mar |              |              |        | TP:E (OD+WL) <br>PV201/202 |        |        |        |
-| Mer | TP:M2 (FA+AP) <br> PV201/212 | TP:M1 (FA+AP)|        | TD:M1 (CM)  |        |        |        |
+| Mer | TP:M2 (FA+AP) <br> PV201/212 | TP:M1 (FA+AP) <br> PV201/212 |        | TD:M1 (CM)  |        |        |        |
 |     |              | TD:M2 (CM)   |        |             |        |        |        |
 | Jeu | TP:PA (FA+AP)|              |        |             |        |        |        |
 | Ven | TP:PB (FA+JC)|              |        |             |        |        |        |
