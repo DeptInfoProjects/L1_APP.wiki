@@ -17,7 +17,7 @@ Welcome to the L1_APP wiki!
 
 |     | 8h00         | 9h45         | 11h30  | 13h15       | 15h00  | 16h45  | 18h30  |
 |:----|:-------------|:-------------|:-------|:------------|:-------|:-------|:-------|
-| Lun | TD:P1 (FA)   | TD:E (OD)    |        |             |        |        |        |
+| Lun | TD:P1 (FA)   | TD:E (OD)    |        |             |        | Cours (OD) |        |
 |     |              | TD:P2 (EL)   |        |             |        |        |        |
 | Mar |              |              |        | TP:E (OD+WL)|        |        |        |
 | Mer | TP:M2 (FA+AP)| TP:M1 (FA+AP)|        | TD:M1 (CM)  |        |        |        |
