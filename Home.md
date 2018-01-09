@@ -19,8 +19,8 @@ Welcome to the L1_APP wiki!
 |:----|:-------------|:-------------|:-------|:------------|:-------|:-------|:-------|
 | Lun | TD:P1 (FA)   | TD:E (OD)    |        |             |        |        |        |
 |     |              | TD:P2 (EL)   |        |             |        |        |        |
-| Mar |              |              |        | TP:E (OD+??)|        |        |        |
+| Mar |              |              |        | TP:E (OD+WL)|        |        |        |
 | Mer | TP:M2 (FA+AP)| TP:M1 (FA+AP)|        | TD:M1 (CM)  |        |        |        |
 |     |              | TD:M2 (CM)   |        |             |        |        |        |
 | Jeu | TP:PA (FA+AP)|              |        |             |        |        |        |
-| Ven | TP:PB (FA+??)|              |        |             |        |        |        |
+| Ven | TP:PB (FA+JC)|              |        |             |        |        |        |
