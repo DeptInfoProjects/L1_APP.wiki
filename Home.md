@@ -1,5 +1,7 @@
 Welcome to the L1_APP wiki!
 
+Etudiants: La page officielle du cours [se trouve ici](https://linfo.olivier-dalle.fr/Enseignements/L1AlgoProgImp)
+
 [Calendrier UFR Sciences](http://unice.fr/faculte-des-sciences/contenus-riches/documents-telechargeables/scolarite/Calendrier20162017sciences.pdf)
 
 ## Equipe Enseignante
